@@ -1,0 +1,32 @@
+{{ if and (eq .Section "posts") (.Params.showPagination | default (.Site.Params.article.showPagination | default true)) }}
+  {{ if or .NextInSection .PrevInSection }}
+    {{ $next := .NextInSection }}
+    {{ $prev := .PrevInSection }}
+    {{ if .Params.invertPagination | default (.Site.Params.article.invertPagination | default false) }}
+      {{ $next = .PrevInSection }}
+      {{ $prev = .NextInSection }}
+    {{ end }}
+    <nav class="article-pagination" aria-label="Navegación entre entradas">
+      {{ if $prev }}
+        {{ $prevNumber := replaceRE "^([0-9]+).*" "$1" $prev.Title }}
+        {{ $prevTitle := replaceRE "^[0-9]+\\.\\s*" "" $prev.Title }}
+        <a class="article-pagination__link article-pagination__link--previous" href="{{ $prev.RelPermalink }}">
+          <span aria-hidden="true">&larr;</span>
+          <span class="article-pagination__label">{{ $prevNumber }} &middot; {{ $prevTitle | emojify }}</span>
+        </a>
+      {{ else }}
+        <span class="article-pagination__empty" aria-hidden="true"></span>
+      {{ end }}
+      {{ if $next }}
+        {{ $nextNumber := replaceRE "^([0-9]+).*" "$1" $next.Title }}
+        {{ $nextTitle := replaceRE "^[0-9]+\\.\\s*" "" $next.Title }}
+        <a class="article-pagination__link article-pagination__link--next" href="{{ $next.RelPermalink }}">
+          <span class="article-pagination__label">{{ $nextNumber }} &middot; {{ $nextTitle | emojify }}</span>
+          <span aria-hidden="true">&rarr;</span>
+        </a>
+      {{ else }}
+        <span class="article-pagination__empty" aria-hidden="true"></span>
+      {{ end }}
+    </nav>
+  {{ end }}
+{{ end }}

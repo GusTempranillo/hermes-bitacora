@@ -1,0 +1,104 @@
+# -- Theme Options --
+# Blowfish theme configuration
+
+robots = "noindex, nofollow"
+colorScheme = "claw"
+defaultAppearance = "dark"
+autoSwitchAppearance = true
+images = ["images/og-claw.png"]
+defaultSocialImage = "images/og-claw.png"
+copyrightHolder = "Tempranillo"
+
+enableA11y = false
+enableSearch = true
+enableCodeCopy = true
+enableStructuredBreadcrumbs = true
+showViews = false
+showLikes = false
+
+mainSections = ["posts"]
+
+disableImageOptimization = false
+disableTextInHeader = true
+
+highlightCurrentMenuArea = true
+smartTOC = true
+smartTOCHideUnfocusedChildren = false
+
+fingerprintAlgorithm = "sha256"
+
+[header]
+  layout = "basic"
+
+[footer]
+  showMenu = true
+  showCopyright = true
+  showThemeAttribution = false
+  showAppearanceSwitcher = true
+  showScrollToTop = true
+
+[homepage]
+  layout = "page"
+  showRecent = true
+  showRecentItems = 1
+  showMoreLink = true
+  showMoreLinkDest = "posts"
+  cardView = true
+  cardViewScreenWidth = false
+  layoutBackgroundBlur = true
+
+[article]
+  showDate = true
+  showCategories = true
+  showTags = false
+  showDateOnlyInArticle = false
+  showDateUpdated = false
+  showAuthor = false
+  showHero = false
+  showBreadcrumbs = true
+  showDraftLabel = true
+  showHeadingAnchors = true
+  showPagination = true
+  invertPagination = false
+  showReadingTime = true
+  showTableOfContents = true
+  showRelatedContent = true
+  relatedContentLimit = 6
+  showTaxonomies = true
+  showAuthorsBadges = false
+  showWordCount = false
+  showZenMode = true
+  sharingLinks = ["meneame", "twitter", "reddit", "whatsapp", "telegram", "facebook", "copy"]
+
+[list]
+  showHero = false
+  showBreadcrumbs = true
+  showSummary = true
+  showViews = false
+  showTableOfContents = false
+  showCards = true
+  orderByWeight = false
+  groupByYear = false
+  cardView = true
+  cardViewScreenWidth = false
+
+[taxonomy]
+  showTermCount = true
+  showHero = false
+  showBreadcrumbs = true
+  showViews = false
+  showTableOfContents = true
+  cardView = true
+
+[term]
+  showHero = false
+  showBreadcrumbs = true
+  showViews = false
+  showTableOfContents = true
+  groupByYear = false
+  cardView = true
+  cardViewScreenWidth = false
+
+[seo]
+  metaDescriptionOrder = ["description", "summary", "site"]
+

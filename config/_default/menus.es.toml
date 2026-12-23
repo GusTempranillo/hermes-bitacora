@@ -1,0 +1,40 @@
+[[main]]
+  name = "Publicaciones"
+  pageRef = "posts"
+  weight = 10
+
+[[main]]
+  name = "Categorías"
+  pageRef = "categories"
+  weight = 20
+
+[[main]]
+  name = "Sobre esta prueba"
+  pageRef = "sobre-esta-prueba"
+  weight = 30
+
+[[main]]
+  name = "Bitácora original"
+  url = "https://mibitacora.eu"
+  weight = 40
+
+[[footer]]
+  name = "Inicio"
+  pageRef = "/"
+  weight = 10
+
+[[footer]]
+  name = "Sobre esta prueba"
+  pageRef = "sobre-esta-prueba"
+  weight = 20
+
+[[footer]]
+  name = "Aviso legal"
+  url = "https://mibitacora.eu/aviso-legal/"
+  weight = 30
+
+[[footer]]
+  name = "Privacidad"
+  url = "https://mibitacora.eu/politica-de-privacidad/"
+  weight = 40
+
