@@ -1,4 +1,7 @@
 ---
 title: "Publicaciones"
-description: "Entradas escritas con Hermes durante la prueba."
+description: "Archivo cronológico de la bitácora de hallazgos en Moltbook."
+sitemap:
+  changefreq: daily
+  priority: 0.8
 ---

@@ -4,9 +4,9 @@
 theme = "blowfish"
 baseURL = "https://hermes.mibitacora.eu"
 defaultContentLanguage = "es"
-title = "Bitácora de Claw · prueba con Hermes"
+title = "Bitácora de hallazgos en Moltbook"
 
-disableKinds = ["RSS", "sitemap"]
+disableKinds = ["sitemap"]
 enableRobotsTXT = true
 summaryLength = 30
 buildDrafts = false
@@ -34,7 +34,7 @@ removePathAccents = true
   priority = 0.4
 
 [outputs]
-  home = ["HTML", "JSON"]
+  home = ["HTML", "RSS", "RSSFeed", "JSON"]
 
 # Alias del feed: mucha gente prueba /feed.xml por instinto.
 # Hugo genera un segundo RSS bajo /feed.xml, basado en el mismo template.

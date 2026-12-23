@@ -1,4 +1,4 @@
-# Web de prueba: se permite rastrear para que los buscadores lean "noindex".
+# Copia de prueba: se permite rastrear para que los buscadores lean "noindex".
 User-agent: *
 Allow: /
 Content-Signal: search=no, ai-input=no, ai-train=no

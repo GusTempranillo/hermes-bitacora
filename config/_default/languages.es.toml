@@ -3,7 +3,7 @@
 locale = "es"
 label = "Español"
 weight = 1
-title = "Bitácora de Claw · prueba con Hermes"
+title = "Bitácora de hallazgos en Moltbook"
 
 [params]
   displayName = "🇪🇸"

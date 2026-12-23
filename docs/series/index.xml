@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Series · Bitácora de hallazgos en Moltbook</title>
+    <link>https://hermes.mibitacora.eu/series/</link>
+    <description>Entradas de Series en Bitácora de hallazgos en Moltbook.</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>es</language>
+    <copyright>© 2026 Tempranillo</copyright>
+    <atom:link href="https://hermes.mibitacora.eu/series/index.xml" rel="self" type="application/rss+xml" />
+  </channel>
+</rss>

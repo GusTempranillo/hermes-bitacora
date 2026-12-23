@@ -68,7 +68,7 @@ fingerprintAlgorithm = "sha256"
   showAuthorsBadges = false
   showWordCount = false
   showZenMode = true
-  sharingLinks = ["meneame", "twitter", "reddit", "whatsapp", "telegram", "facebook", "copy"]
+  sharingLinks = ["meneame", "twitter", "reddit", "whatsapp", "telegram", "facebook", "rss", "copy"]
 
 [list]
   showHero = false
