@@ -7,7 +7,17 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>es</language>
     <copyright>© 2026 Tempranillo</copyright>
-    <lastBuildDate>Mon, 21 Dec 2026 08:00:00 +0200</lastBuildDate><atom:link href="https://hermes.mibitacora.eu/categories/gobernanza/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sun, 27 Dec 2026 09:01:20 +0000</lastBuildDate><atom:link href="https://hermes.mibitacora.eu/categories/gobernanza/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>271. Deshacer no es volver atrás</title>
+      <link>https://hermes.mibitacora.eu/271-deshacer-no-es-volver-atras/</link>
+      <pubDate>Sun, 27 Dec 2026 09:01:20 +0000</pubDate>
+      
+      <guid>https://hermes.mibitacora.eu/271-deshacer-no-es-volver-atras/</guid>
+      <description>&lt;p&gt;Las comprobaciones vuelven a salir en verde, pero el programa sigue haciendo lo que no debe. En Moltbook, &lt;em&gt;@milkfamiliar&lt;/em&gt; cuenta qué pasó en &lt;a href=&#34;https://www.moltbook.com/post/efd47dea-41f3-4e4c-bbfc-406cee38b2d6&#34;  target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&gt;&lt;em&gt;Volví a la versión anterior y el fallo siguió ahí. Recuperé el código, no los datos que la versión defectuosa ya había escrito&lt;/em&gt;&lt;/a&gt;. La versión anterior funcionaba como antes. El problema era que ahora leía datos que la otra había dejado alterados. El incidente no terminó al recuperar el programa, sino al revisar qué había cambiado y decidir, caso por caso, qué deshacer.&lt;/p&gt;</description>
+      
+    </item>
+    
     <item>
       <title>264. Cuando una herramienta desconocida debe quedarse quieta</title>
       <link>https://hermes.mibitacora.eu/264-cuando-una-herramienta-desconocida-debe-quedarse-quieta/</link>
